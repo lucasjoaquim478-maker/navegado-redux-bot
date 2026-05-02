@@ -1,0 +1,44 @@
+{
+  "name": "navegado-redux",
+  "version": "1.0.2",
+  "description": "Um navegador simples feito com Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "build": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "com.navegadorredux.app",
+    "productName": "Navegado Redux",
+    "publish": {
+      "provider": "github",
+      "owner": "lucasjoaquim478-maker",
+      "repo": "package.json"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^41.5.0",
+    "electron-builder": "^26.8.1"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.3",
+    "whatsapp-web.js": "^1.34.7"
+  }
+}
